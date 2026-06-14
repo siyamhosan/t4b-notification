@@ -1,0 +1,5 @@
+node_modules
+.commandcode
+data
+.env
+dist
